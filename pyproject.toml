@@ -1,0 +1,13 @@
+[project]
+name = "pokeapi"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "basedpyright>=1.36.2",
+    "fastapi>=0.127.0",
+    "httpx>=0.28.1",
+    "pyrefly>=0.46.1",
+    "ruff>=0.14.10",
+    "uvicorn>=0.40.0",
+]

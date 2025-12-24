@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="uv (PokeAPI)" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="uv (PokeAPI)" project-jdk-type="Python SDK" />
+  <component name="PyreflyConfiguration">
+    <option name="inlayHints" value="false" />
+  </component>
+  <component name="PyrightConfiguration">
+    <option name="enabled" value="true" />
+    <option name="inlayHints" value="false" />
+  </component>
+  <component name="RuffConfiguration">
+    <option name="enabled" value="true" />
+  </component>
+</project>
